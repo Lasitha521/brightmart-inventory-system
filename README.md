@@ -17,4 +17,4 @@ A desktop inventory control and billing system built with Java Swing and MySQL, 
 ## Setup Instructions
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/Lasitha521/brightmart-inventory-system.git](https://github.com/Lasitha521/brightmart-inventory-system.git)
+  git clone https://github.com/Lasitha521/brightmart-inventory-system.git
